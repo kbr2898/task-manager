@@ -77,10 +77,7 @@ class TaskController extends Controller
         'description' => 'required|string',
         'due_date'    => 'required|date',
         'status'      => 'required|in:pending,completed',
-        'is_done'     => 'nullable|boolean',
     ]);
-
-    $validated['is_done'] = $request->has('is_done');
 
     $task->update($validated);
 
